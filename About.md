@@ -20,7 +20,7 @@ Samhita is an
 * Structured
 * Explainatory visuals
 * Stay away from left v/s right polarization 
-
+* Focus on things that do not change over time
 
 
 
