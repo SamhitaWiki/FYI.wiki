@@ -2,6 +2,14 @@
 
 Back in 2015, we (pykih) visualized the Census of India and [Changes made to the Constitution of India](http://constitution-of-india.pykih.com). The later was done along with data journalist Rukmini Shrinivasan from The Hindu and the Vidhi Center. The project was well-received. Since then, we have wanted to start our own site or initiative with visual essays on issues that matter.
 
+## Problems we want to solve
+
+* 
+
+Over the years, we have realized that good visualizations can help people imagine and grasp ideas that they were previously aware of.
+
+[Analytical Knives from Robert Pirsig's Zen and the Art of Motorcycle Maintenance](https://www.philosophyetc.net/2004/09/analytic-knife.html)
+
 Our essays will cover —
 
 * Methods: How to do things
@@ -20,7 +28,6 @@ Systematic collection of knowledge
 
 ## Inspiration
 
-* [Analytical Knives from Robert Pirsig's Zen and the Art of Motorcycle Maintenance](https://www.philosophyetc.net/2004/09/analytic-knife.html)
 * [Pudding.cool](https://pudding.cool/) and [Polygraph.cool](http://polygraph.cool/)
 * [DataSketches](http://www.datasketch.es/)
 * [Wikipedia](https://www.Wikipedia.org)
