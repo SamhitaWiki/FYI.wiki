@@ -2,6 +2,14 @@
 
 Back in 2015, we (pykih) visualized the Census of India and [Changes made to the Constitution of India](http://constitution-of-india.pykih.com). The later was done along with data journalist Rukmini Shrinivasan from The Hindu and the Vidhi Center. The project was well-received. Since then, we have wanted to start our own site or initiative with visual essays on issues that matter.
 
+Our essays will cover —
+
+* Methods: How to do things
+* Systems: How things work in the real world
+* Contrast: Compare and contrast two narratives on the same issues
+* Networks: See how people, places, things and organizations are related
+
+
 Samhita is an initiative to create a collective
 Systematic collection of knowledge
 
