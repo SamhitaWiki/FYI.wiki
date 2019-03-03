@@ -10,6 +10,7 @@ Our essays will cover —
 * Networks: See how people, places, things and organizations are related
 
 
+
 Samhita is an initiative to create a collective
 Systematic collection of knowledge
 
